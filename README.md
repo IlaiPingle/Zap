@@ -121,20 +121,8 @@ Create a `.env` file in the root directory:
 ```
 BUSINESS_URL=https://example.com
 GEMINI_API_KEY=your_api_key_here
+ZAP_MINISITE_URL=https://www.d.co.il/exemple/exemple/
 ```
-
----
-
-### Option 2: `urls.txt`
-
-Create a file:
-
-```
-https://example1.com
-https://example2.com
-```
-
-The system will automatically use this if `.env` is not provided.
 
 ---
 
@@ -172,7 +160,7 @@ jupyter notebook
 
 ## 🧪 Example Output
 
-### 🧾 Customer Card
+### 🧾 Customer Card (AC axample)
 
 ```
 Business Overview:
@@ -210,7 +198,6 @@ Would you like us to set up a mini-site?
 ## 🚀 Future Improvements
 
 * Smarter link ranking (content-based selection)
-* Full crawler with depth control
 * Integration with CRM systems (e.g., Salesforce)
 * Streamlit UI for user-friendly interaction
 * Multilingual support (Hebrew/English)
@@ -223,28 +210,5 @@ Would you like us to set up a mini-site?
 * Used **LLM for semantic understanding** instead of rule-based parsing
 * Designed system to be **modular and scalable**
 
----
-
-## 🧠 What This Demonstrates
-
-* Practical use of GenAI in real-world workflows
-* Ability to transform unstructured data into actionable insights
-* Product thinking + engineering implementation
-
----
-
-## 👨‍💻 Author
-
-Developed as part of a technical assignment for a **GenAI Exploration role**.
-
----
-
-## 📬 Notes
-
-This project is a prototype intended to demonstrate:
-
-* Technical capability
-* System design thinking
-* Practical AI integration
 
 ---
